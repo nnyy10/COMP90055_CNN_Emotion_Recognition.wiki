@@ -72,7 +72,7 @@ With the Dokerfile, we'll be able to build the docker image by entering the same
 
 `docker build -t myimage .`
 
-to view the docker images exist:
+to view the existed docker images:
 
 `docker images`
 
