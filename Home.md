@@ -89,7 +89,7 @@ with this container running, go to `localhost` or `0.0.0.0` to view the page.
 
 ### run container on Ubuntu
 
-to enter the ubuntu server, ` ssh -i /Users/dunn/Desktop/flask_app_pk ubu45.113.235.79 
+to enter the ubuntu server, ` ssh -I /your/directory/to/flask_app_pk ubuntu@45.113.235.79 
 ` 
 The image is already pushed on the docker hub with a tag of 983358/myimage
 
